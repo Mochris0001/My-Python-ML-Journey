@@ -1,3 +1,7 @@
+def week_activity():
+    for i in range(len(study)):
+        print(f"You read {study[i]} for {hours_of_study[i]} hours")
+
 study = []
 hours_of_study = []
 
@@ -22,5 +26,4 @@ while new_entry == "yes":
         else:
             print("You entered the wrong Input, \nDo you still want to make another entry? \nYes or No")
 
-print(study)
-print(hours_of_study)
+week_activity()
